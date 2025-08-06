@@ -1,5 +1,7 @@
 FSL-based pipeline included: (1) run merging per phase-encoding direction; (2) TOPUP distortion correction; (3) EDDY motion/eddy-current correction; (4) brain extraction (BET, f=0.3); (5) DTI fitting generating FA/MD maps.
 
+Protocol to download neuroimaging datasets from Synapse
+
 
 
 Statistical Analysis : 
