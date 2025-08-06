@@ -5,18 +5,7 @@ Required software and Python packages:
     - FSL (https://fsl.fmrib.ox.ac.uk/fsl/fslwiki)
     - Python packages: numpy, pandas, nibabel, scipy, matplotlib, seaborn, joblib
 
-Dataset structure expected:
-/home/dev0v/Videos/LATAM_DATA_MRI/
-├── AD/           # Alzheimer's Disease patients
-│   ├── *.nii.gz (DWI data)
-│   ├── *.bval
-│   └── *.bvec
-│   └── ...
-└── PD/           # Parkinson's Disease patients
-    ├── *.nii.gz (DWI data)
-    ├── *.bval
-    └── *.bvec
-    └── ...
+@author : Vasudev Devulapally
 """
 
 import os
